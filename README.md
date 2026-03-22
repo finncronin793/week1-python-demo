@@ -1,1 +1,1 @@
-# week1-python-demo
+# python-demo
